@@ -110,17 +110,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/core@npm:^8.1.3":
-  version: 8.1.3
-  resolution: "@babel/core@npm:8.1.3"
+"@babel/core@npm:^8.1.4":
+  version: 8.1.4
+  resolution: "@babel/core@npm:8.1.4"
   dependencies:
     "@babel/code-frame": ^8.0.6
-    "@babel/generator": ^8.1.3
+    "@babel/generator": ^8.1.4
     "@babel/helper-compilation-targets": ^8.0.7
-    "@babel/helpers": ^8.1.3
+    "@babel/helpers": ^8.1.4
     "@babel/parser": ^8.1.3
     "@babel/template": ^8.1.2
-    "@babel/traverse": ^8.1.3
+    "@babel/traverse": ^8.1.4
     "@babel/types": ^8.1.3
     "@types/convert-source-map": ^2.0.0
     "@types/gensync": ^1.0.5
@@ -131,7 +131,7 @@ __metadata:
     json5: ^2.2.3
     obug: ^3.0.0
     verkit: ^0.5.0
-  checksum: 3cd5d08819bebcb8127f1a897c34f4c638c10c6624eeefb1589d206f0adad8a7d7d183d9b2956e9be760aac43a1e68c74e6415e18dd9e719480b18989fe711f5
+  checksum: 18bf592e5d2ad8d9ebdcbff09ffc145ef1ab5aaf8a3361c48af42d396576e25765c25f892747cba7fcc346d1b3513f3ea82175d6bffb3879a42b4dc23580698d
   languageName: node
   linkType: hard
 
@@ -175,7 +175,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/generator@npm:^8.1.3, @babel/generator@npm:^8.1.8":
+"@babel/generator@npm:^8.1.4, @babel/generator@npm:^8.1.8":
   version: 8.1.9
   resolution: "@babel/generator@npm:8.1.9"
   dependencies:
@@ -482,7 +482,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/helpers@npm:^8.1.3":
+"@babel/helpers@npm:^8.1.4":
   version: 8.1.8
   resolution: "@babel/helpers@npm:8.1.8"
   dependencies:
@@ -1806,7 +1806,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/traverse@npm:^8.1.3":
+"@babel/traverse@npm:^8.1.4":
   version: 8.1.8
   resolution: "@babel/traverse@npm:8.1.8"
   dependencies:
@@ -9824,9 +9824,9 @@ __metadata:
   linkType: hard
 
 "node-forge@npm:^1":
-  version: 1.4.4
-  resolution: "node-forge@npm:1.4.4"
-  checksum: 90ee55e8db4b2adedda737f1e6396f609c24ba4bdc2c3f978fd2b542b0af43068e66180c9ef796cf22aa96c994d273a9e691c488aaaebcb5f40a26dc8b534932
+  version: 1.5.0
+  resolution: "node-forge@npm:1.5.0"
+  checksum: fb9ed4660072bfc95e0d29eefddbe931c729f74045ea6d97991b3cf8d1e3394178de1637b61d477ed32c14982de7e0074e67bee8781edbf2aa0fff6f041e8185
   languageName: node
   linkType: hard
 
@@ -10839,7 +10839,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "react-native-rn-wrap-example@workspace:example"
   dependencies:
-    "@babel/core": ^8.1.3
+    "@babel/core": ^8.1.4
     "@babel/preset-env": ^7.25.3
     "@babel/runtime": ^7.25.0
     "@react-native-community/cli": 17.0.1
